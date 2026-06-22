@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #e83c34; /* CTA red-orange */
+  --color-secondary: #0c344e; /* navy */
+  --color-accent: #125784; /* blue */
+  --color-secondary-overlay: rgba(12, 52, 78, 0.75);
+
+  /* Typography */
+  --font-display: 'Chillax', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  --text-xs: 24px;
+  --text-sm: 32px;
+  --text-md: 64px;
+  --text-lg: 128px;
+
+  /* Spacing */
+  --spacing-1: 10px;
+  --spacing-2: 15px;
+  --spacing-3: 20px;
+  --spacing-4: 30px;
+  --spacing-5: 40px;
+  --spacing-6: 75px;
+  --spacing-7: 80px;
+  --spacing-8: 100px;
+
+  /* Radii */
+  --radius-sm: 21px;
+  --radius-md: 30px;
+  --radius-full: 100px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+}
